@@ -3,4 +3,4 @@
 - Carbon 500M/3B/8B on GENEB (#1/#2/#4) + BLAS probe thread-pinning fix (via `@J-ratio`) -> [GENEB #4-#7](https://github.com/darlednik/GENEB/pull/6)
 
 ### Day job
-- H2LooP -> [STRATA Eval](https://h2loop.ai/strata-eval) (24h inference-porting benchmark & RLVR around unseen AI accelerators)
+- RLVR and inference stacks for AI accelerators at H2LooP (e.g. [STRATA Eval](https://h2loop.ai/strata-eval))
