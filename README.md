@@ -4,3 +4,5 @@
 
 ### Day job
 - RLVR and inference stacks for AI accelerators at H2LooP (e.g. [STRATA Eval](https://h2loop.ai/strata-eval))
+
+X: [@Jatin_Kishnani](https://x.com/Jatin_Kishnani)
